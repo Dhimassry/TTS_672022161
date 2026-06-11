@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">EduDashboard</string>
+
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_account">Account</string>
+
+    <string name="dashboard_title">Course Material Summary:</string>
+    <string name="dashboard_materials">- Layout &amp; View (ConstraintLayout)\n- ViewBinding Interaction\n- Intent (Explicit &amp; Implicit)\n- Fragment Lifecycle</string>
+    <string name="btn_buka_dokumentasi">OPEN DOCUMENTATION</string>
+
+    <string name="hint_nama">Input Name</string>
+    <string name="hint_nim">Input Student ID</string>
+    <string name="hint_ipk">Target GPA (0.00 - 4.00)</string>
+    <string name="btn_simpan_profil">SAVE PROFILE</string>
+
+    <string name="error_kosong">This field cannot be empty</string>
+    <string name="error_ipk_invalid">GPA must be between 0.00 and 4.00</string>
+
+    <string name="detail_appbar_title">Account Summary</string>
+    <string name="detail_success">Data Saved Successfully!</string>
+
+    <string name="detail_nama">Name : %1$s</string>
+    <string name="detail_nim">Student ID : %1$s</string>
+    <string name="detail_ipk">Target GPA This Semester: %1$s</string>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">EduDashboard</string>
+
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_account">Account</string>
+
+    <string name="dashboard_title">Ringkasan Materi Kuliah:</string>
+    <string name="dashboard_materials">- Layout &amp; View (ConstraintLayout)\n- ViewBinding Interaction\n- Intent (Explicit &amp; Implicit)\n- Fragment Lifecycle</string>
+    <string name="btn_buka_dokumentasi">BUKA DOKUMENTASI</string>
+
+    <string name="hint_nama">Input Nama</string>
+    <string name="hint_nim">Input NIM</string>
+    <string name="hint_ipk">Target IPK (0.00 - 4.00)</string>
+    <string name="btn_simpan_profil">SIMPAN PROFIL</string>
+
+    <string name="error_kosong">Kolom ini tidak boleh kosong</string>
+    <string name="error_ipk_invalid">IPK harus berada di antara 0.00 hingga 4.00</string>
+
+    <string name="detail_appbar_title">Ringkasan Akun</string>
+    <string name="detail_success">Data Berhasil Disimpan!</string>
+
+    <string name="detail_nama">Nama : %1$s</string>
+    <string name="detail_nim">NIM : %1$s</string>
+    <string name="detail_ipk">Target IPK Semester Ini: %1$s</string>
+</resources>
